@@ -1,5 +1,6 @@
 # X-CSRF Token Generator
 ## Created for `<form></form>` in a php allowing website
+## Created for Developing purposes and educational use only
 ### Developed By: [Altify](https://github.com/Altify-Development)
 [Gen Online](https://altify-developing-001.netlify.app/CSRF/X-CSRF-GEN.html)
 ```html

@@ -1,11 +1,13 @@
-### [Fake Person Creator](https://github.com/Altify-Development/Fake-Person-Generator)
 # Fake-Person-Generator
+
+[Fake Person Creator](https://github.com/Altify-Development/Fake-Person-Generator)
 
 ## Created By Altify#0001
 
-# the current open-source script is not working, but the compiled version in the release log is fully working.
+## Description
+A WIP application that creates an entire fake person, with everything that they would really have, from accounts, to license plates, to hospital records. Extends to Cryptocurrency Services, Banking Balances, even dental information, anything you do with this can i cannot be held responsible for also discord.gg/alts is my discord server 1,000 members free stuff
+The current open-source script is not working, but the compiled version in the release log is fully working.
 
-## A WIP application that creates an entire fake person, with everything that they would really have, from accounts, to license plates, to hospital records. Extends to Cryptocurrency Services, Banking Balances, even dental information, anything you do with this can i cannot be held responsible for also discord.gg/alts is my discord server 800 members free stuff
 
 <img src='https://altify-developing-001.netlify.app/img/fpc.gif'>
 
@@ -34,7 +36,9 @@
 ### Warning
 1. Size
 - Each account takes up ~approx 4kb of data, as in 4,000 bytes/characters still ~approx
-- Must be run as administrator so it can elevate its runtime process, and so it can make the memory reading faster so it doesn't use too much cpu
+- Must be run as administrator so it can elevate its runtime process, and so it can make the memory reading faster so it doesn't use too much CPU
+2. For Educational Purposes Only
+- I will not be held accountable for any harm done using this program
 
 
 ### Updates
@@ -81,7 +85,6 @@ Items with an "x" next to them have been completed
   - Creating a gui background
   - Adding more capture data x
   - Adding auto drop discord bot ( enter your bot token<sub>1</sub> )
-###### For Educational Purposes Only - I will not be held accountable for any harm done using this program
 #### References
 1. Making a video guide on how to create a bot and get the token to set up the dropper
   - Must Have node.js installed

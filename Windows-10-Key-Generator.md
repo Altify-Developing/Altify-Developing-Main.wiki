@@ -2,7 +2,9 @@
 join the discord - [https://discord.altifydeveloping.com/](https://discord.altifydeveloping.com/)
 
 ## Use
-Visit one of the following domains for my generator {
+Visit one of the following domains for my generator 
+
+{
 
 [windows-key-generator.netlify.app](https://windows-key-generator.netlify.app/)
 
@@ -17,6 +19,7 @@ Visit one of the following domains for my generator {
 [windowsgen.altifydeveloping.com](https://windowsgen.altifydeveloping.com/)
 
 }
+
 Hit one of creating keys buttons 
 
 ### How it works
